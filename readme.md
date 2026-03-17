@@ -1,6 +1,6 @@
 # 🚀 Hi, I'm Sachin  
 💻 Aspiring Cloud & DevOps Engineer  
-📍 Pune, India  
+📍 Mumbai, India  
 
 ---
 
@@ -54,8 +54,8 @@
 
 ## 🌐 Connect With Me  
 
-- 💼 LinkedIn: https://linkedin.com/in/YOUR_LINK  
-- 📧 Email: your-email@example.com  
+- 💼 LinkedIn: ---  
+- 📧 Email: mintingblock123@gmail.com 
 
 ---
 
@@ -70,6 +70,4 @@
 - Master CI/CD pipelines  
 - Become a Cloud Engineer  
 
----
-
-⭐ *Feel free to check out my repositories and give a star if you like them!*  
+---                                                                 
